@@ -2,7 +2,6 @@
 
 **Project Ideas**
 1. [Accessibility Hero](./Accessibility-Hero) `H`
-1. [Link Recovery](./Link-Recovery) `H`
 1. [Message of the Day](./Message-of-the-Day) `H`
 1. [Selective Deadline Extensions](./Selective-Deadline-Extensions) `H`
 1. [Testing Hero](./Testing-Hero) `H`

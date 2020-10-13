@@ -5,3 +5,4 @@
 * [Optimized Student Profiles](./Optimized-Student-Profiles)
 * [Omni Comments](./Omni-Comments)
 * [Stats and Charts](./Stats-and-Charts)
+* [Link Recovery](./Link-Recovery)
