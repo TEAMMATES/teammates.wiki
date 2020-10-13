@@ -128,9 +128,7 @@ Even queries regarding a specific project in the ideas page can be posted in the
 
 * [**Damith C. Rajapakse**](https://www.comp.nus.edu.sg/~damithch): TEAMMATES Founder and GSoC Project Admin. Teaches at the School of Computing, National University of Singapore. Experienced in running software projects in the industry and in teaching software engineering to students. Has written several books related to software engineering. Academic advisor for past GSoC participants from NUS. Contact: `damith [at] comp.nus.edu.sg`.
 
-* [**Wilson Kurniawan**](https://github.com/wkurniawan07): TEAMMATES Chief Maintainer and GSoC Project Admin. Past GSoC-er (2015). Project member since 2015. Currently a professional software engineer focusing on web application development and data management/warehousing.
-
-* **Other mentors:** To be selected from senior developers listed [here](http://teammatesv4.appspot.com/about.jsp).
+* **Other mentors:** To be selected from senior developers listed [here](http://teammatesv4.appspot.com/web/front/about).
 
 ## Resources
 
