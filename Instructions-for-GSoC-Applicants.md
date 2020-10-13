@@ -1,4 +1,4 @@
-_Note: this is a generic document for GSoC application in any year. We are not a mentoring organization in GSoC 2019._
+_Note: this is a generic document for GSoC application in any year._
 
 * [Application procedure](#application-procedure)
 * [Selection criteria](#selection-criteria)
