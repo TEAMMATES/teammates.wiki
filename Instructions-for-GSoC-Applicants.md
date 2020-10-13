@@ -40,8 +40,8 @@ _Note: this is a generic document for GSoC application in any year._
 
    Objective: to show coding abilities and that you can follow our workflow.<br>
    You need to do the previous step before fixing issues. Steps for fixing an issue is explained in the [process document](https://github.com/TEAMMATES/teammates/blob/master/docs/process.md).
-   1. When picking issues to fix, try to pick easier issues first (those labelled `d.FirstTimers` or `d.Contributors`).
-   1. Do not fix more than one issue labelled `d.FirstTimers`. After fixing one of those, you are no longer a first timer.
+   1. When picking issues to fix, try to pick easier issues first (those labelled `good first issue` or `help wanted`).
+   1. Do not fix more than one issue labelled `good first issue`. After fixing one of those, you are no longer fixing your "first issue".
    1. Try to avoid issues for which there are existing ongoing active pull requests. If you are not sure if an open PR is still active, you can always post a comment in that PR and ask the author.
    1. When there are multiple pull requests for the same issue, we merge the one that reaches the _ready to merge_ status (indicated by the `s.ToMerge` label) first.
 
