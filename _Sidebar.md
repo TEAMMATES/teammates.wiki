@@ -19,7 +19,6 @@
 1. [Rich-Text in Questions](./Rich-Text-in-Questions) `M`
 
 1. [Data Protection](./Data-Protection) `M` :microscope:
-1. [On Premise Deployment](./On-Premise-Deployment) `M` :microscope:
 1. [Performance Hero](./Performance-Hero) `M` `R` :microscope:
 
 1. [Feedback Resume](./Feedback-Resume) `L`
