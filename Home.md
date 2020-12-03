@@ -9,7 +9,7 @@ All the project ideas listed here are big enough to do as separate short-term su
 **Project status:**
 * **Active**: The project is being actively worked on by at least one person.
 * **Open**: The project is accepting new proposals.
-* **Recurring**: An open-ended project that can be done multiple times. While many have undertaken and completed those projects in the past, those projects will continue accepting new idea proposals to continuously improve the core features/aspects of the system.
+* **Recurring**: An open-ended project that can be done multiple times. While many have undertaken and completed those projects in the past, those projects will continue accepting new idea proposals to continuously improve the core features/aspects of the system. Recurring projects are marked with `R` in the side bar.
 * **Archived**: The project is not accepting new proposals. This could be the case for project ideas formulated in the past and are no longer deemed necessary.
 * **Suspended**: The project is abandoned before completion and the team is currently assessing the action to be taken.
 * **Completed**: The project has been completed and is no longer available. The list of completed projects are [here](./Completed-Projects).

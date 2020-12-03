@@ -1,6 +1,6 @@
 * **Priority**: Medium
 * **Knowledge required**: Full-stack development/testing, E2E testing
-* **Status**: Open
+* **Status**: Open, Recurring
 
 This project consists of two independent parts:
 1. Improving the email infrastructure of TEAMMATES.
