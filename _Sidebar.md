@@ -20,7 +20,7 @@
 
 1. [Data Protection](./Data-Protection) `M` :microscope:
 
-1. [Email Plus](./Email-Plus) `M` `R`
+1. [Email Plus](./Email-Plus) `L` `R`
 1. [Message of the Day](./Message-of-the-Day) `L`
 
-* [**Completed Projects**](./Completed-Projects)
+[**Completed Projects**](./Completed-Projects)
