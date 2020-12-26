@@ -10,7 +10,6 @@
 1. [LMS Integration](./LMS-Integration) `H` :microscope:
 
 1. [Comments for Responses](./Comments-for-Responses) `M` `R`
-1. [Email Plus](./Email-Plus) `M` `R`
 1. [Multiple Team Structures](./Multiple-Team-Structures) `M`
 1. [Per-Receiver Submission](./Per-Receiver-Submission) `M`
 1. [Questions Plus](./Questions-Plus) `M` `R`
@@ -20,4 +19,5 @@
 
 1. [Data Protection](./Data-Protection) `M` :microscope:
 
+1. [Email Plus](./Email-Plus) `M` `R`
 1. [Message of the Day](./Message-of-the-Day) `L`
