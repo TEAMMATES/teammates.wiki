@@ -2,9 +2,9 @@
 
 **Project Ideas**
 1. [Accessibility Hero](./Accessibility-Hero) `H` `R`
-1. [Message of the Day](./Message-of-the-Day) `H`
 1. [Selective Deadline Extensions](./Selective-Deadline-Extensions) `H`
 1. [Testing Hero](./Testing-Hero) `H` `R`
+1. [Performance Hero](./Performance-Hero) `H` `R` :microscope:
 
 1. [Continuous Profiling](./Continuous-Profiling) `H` :microscope:
 1. [LMS Integration](./LMS-Integration) `H` :microscope:
@@ -19,5 +19,5 @@
 1. [Rich-Text in Questions](./Rich-Text-in-Questions) `M`
 
 1. [Data Protection](./Data-Protection) `M` :microscope:
-1. [Performance Hero](./Performance-Hero) `M` `R` :microscope:
 
+1. [Message of the Day](./Message-of-the-Day) `L`

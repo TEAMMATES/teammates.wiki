@@ -1,4 +1,4 @@
-* **Priority**: High
+* **Priority**: Low
 * **Knowledge required**: Front-end development/testing
 * **Status**: Open
 
