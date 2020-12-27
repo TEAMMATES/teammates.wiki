@@ -2,7 +2,7 @@ Welcome to TEAMMATES wiki! This space is used only for project ideas.
 
 # Current Project Ideas
 
-**The list of current project ideas are given in the side bar on the right,** with the priority of each project marked next to it (`H`: High, `M`: Medium, `L`: Low). Projects that require a significant research element are marked with a :microscope:.
+**The list of current project ideas are given in the side bar on the right,** with the priority of each project marked next to it (`VH`: Very High, `H`: High, `M`: Medium, `L`: Low). Projects that require a significant research element are marked with a :microscope:.
 
 All the project ideas listed here are big enough to do as separate short-term sub-projects. Ideas for smaller features can be found in [our issue tracker](../issues).
 

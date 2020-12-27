@@ -1,10 +1,11 @@
 [**Home**](./Home)
 
 **Project Ideas**
-1. [Accessibility Hero](./Accessibility-Hero) `H` `R`
+1. [Accessibility Hero](./Accessibility-Hero) `VH` `R` :microscope:
+1. [Performance Hero](./Performance-Hero) `VH` `R` :microscope:
+
 1. [Selective Deadline Extensions](./Selective-Deadline-Extensions) `H`
 1. [Testing Hero](./Testing-Hero) `H` `R`
-1. [Performance Hero](./Performance-Hero) `H` `R` :microscope:
 
 1. [Continuous Profiling](./Continuous-Profiling) `H` :microscope:
 1. [LMS Integration](./LMS-Integration) `H` :microscope:
