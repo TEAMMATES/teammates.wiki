@@ -1,4 +1,4 @@
-* **Priority**: High
+* **Priority**: Medium
 * **Knowledge required**: Back-end development/testing, API design, information security
 * **Status**: Open
 
