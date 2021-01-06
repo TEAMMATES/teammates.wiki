@@ -3,6 +3,7 @@
 **Project Ideas**
 1. [Accessibility Hero](./Accessibility-Hero) `VH` `R` :microscope:
 1. [Performance Hero](./Performance-Hero) `VH` `R` :microscope:
+1. [Automation Hero](./Automation-Hero) `VH` :microscope:
 
 1. [Audit Logs for Instructors](./Audit-Logs-for-Instructors) `H`
 1. [Selective Deadline Extensions](./Selective-Deadline-Extensions) `H`
