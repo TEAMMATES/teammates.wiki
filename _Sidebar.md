@@ -6,6 +6,7 @@
 1. [Automation Hero](./Automation-Hero) `VH` :microscope:
 
 1. [Audit Logs for Instructors](./Audit-Logs-for-Instructors) `H`
+1. [Google App Engine Runtime Upgrade](./Google-App-Engine-Runtime-Upgrade) `H`
 1. [Selective Deadline Extensions](./Selective-Deadline-Extensions) `H`
 1. [Testing Hero](./Testing-Hero) `H` `R`
 
