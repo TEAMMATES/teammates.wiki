@@ -1,4 +1,4 @@
-* **Priority**: Low
+* **Priority**: Medium
 * **Knowledge required**: Full-stack development/testing, Security Policy
 * **Status**: Open
 
