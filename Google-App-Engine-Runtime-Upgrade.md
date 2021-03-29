@@ -1,6 +1,6 @@
 * **Priority**: High
 * **Knowledge required**: Back-end development/testing, information security, infrastructure configuration and management, Google Cloud Platform services
-* **Status**: Open
+* **Status**: Ongoing
 
 TEAMMATES is currently deployed in Google App Engine Standard Environment for Java 8, which is part of the first generation runtime provided by Google App Engine. This decision dated back to TEAMMATES' inception in 2010, although it started with Java 6 and upgraded to Java 8 at some point of time. The first generation runtime for Java 8 comes bundled with Jetty web framework and many APIs to perform different functions.
 
