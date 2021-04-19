@@ -1,6 +1,6 @@
 * **Priority**: High
 * **Knowledge required**: Back/front-end development/testing, testing (particularly L&P testing) patterns and methodologies
-* **Status**: Active (see [here](https://github.com/TEAMMATES/teammates/projects/7))
+* **Status**: Completed
 
 Implement proper profiling operations for both front-end and back-end (and also in integration) for TEAMMATES.
 

@@ -5,13 +5,10 @@
 1. [Performance Hero](./Performance-Hero) `VH` `R` :microscope:
 1. [Automation Hero](./Automation-Hero) `VH` :microscope:
 
-1. [Audit Logs for Instructors](./Audit-Logs-for-Instructors) `H`
 1. [Google App Engine Runtime Upgrade](./Google-App-Engine-Runtime-Upgrade) `H`
 1. [Logs Interface for Senior Devs](./Logs-Interface-for-Senior-Devs) `H`
 1. [Selective Deadline Extensions](./Selective-Deadline-Extensions) `H`
 1. [Testing Hero](./Testing-Hero) `H` `R`
-
-1. [Continuous Profiling](./Continuous-Profiling) `H` :microscope:
 
 1. [LMS Integration](./LMS-Integration) `M` :microscope:
 1. [Comments for Responses](./Comments-for-Responses) `M` `R`
