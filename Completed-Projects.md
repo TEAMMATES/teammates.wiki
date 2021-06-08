@@ -1,6 +1,7 @@
 ## 2021
 
 * [Audit Logs for Instructors](./Audit-Logs-for-Instructors)
+* [Results View Tracking](./Results-View-Tracking)
 
 ## 2020
 

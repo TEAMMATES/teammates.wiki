@@ -1,6 +1,6 @@
 * **Priority**: High
 * **Knowledge required**: Full-stack development/testing, E2E testing
-* **Status**: Blocked
+* **Status**: Ongoing
 
 One of the restrictions in TEAMMATES development is that developers are not allowed to view application logs and database contents as they contain confidential user information. This is a valid restriction and must be kept in place.
 

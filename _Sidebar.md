@@ -17,7 +17,6 @@
 1. [Per-Receiver Submission](./Per-Receiver-Submission) `M`
 1. [Questions Plus](./Questions-Plus) `M` `R`
 1. [Reports Plus](./Reports-Plus) `M` `R`
-1. [Results View Tracking](./Results-View-Tracking) `M`
 1. [Rich-Text in Questions](./Rich-Text-in-Questions) `M`
 
 1. [Data Protection](./Data-Protection) `M` :microscope:
