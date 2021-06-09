@@ -7,6 +7,7 @@
 
 * [Continuous Profiling](./Continuous-Profiling)
 * [Link Recovery](./Link-Recovery)
+* [E2E Testing Revamp](./E2E-Testing-Revamp)
 
 ## 2018
 
