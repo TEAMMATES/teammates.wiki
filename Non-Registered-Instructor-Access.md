@@ -1,6 +1,6 @@
 * **Priority**: High
 * **Knowledge required**: Back/front-end development/testing, E2E testing
-* **Status**: Open
+* **Status**: Ongoing
 
 Instructor users of TEAMMATES can be categorized into two spectrums:
 1. Instructors who creates the feedback session and audits the results across their courses.

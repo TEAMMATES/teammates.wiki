@@ -2,6 +2,8 @@
 
 * [Audit Logs for Instructors](./Audit-Logs-for-Instructors)
 * [Results View Tracking](./Results-View-Tracking)
+* [Google App Engine Runtime Upgrade](./Google-App-Engine-Runtime-Upgrade)
+* [Logs Interface for Senior Devs](./Logs-Interface-for-Senior-Devs)
 
 ## 2020
 
