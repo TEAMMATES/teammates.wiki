@@ -1,6 +1,6 @@
 * **Priority**: Very High
 * **Knowledge required**: DevOps, scripting
-* **Status**: Open
+* **Status**: Ongoing
 
 Currently, we handle all lifecycle of issues and PRs manually. There is a limited automation via [`teammates-bot`](https://github.com/TEAMMATES/teammates-ops/tree/master/github-bot) which checks for PR title and description.
 

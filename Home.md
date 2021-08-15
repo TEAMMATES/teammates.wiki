@@ -7,7 +7,7 @@ Welcome to TEAMMATES wiki! This space is used only for project ideas.
 All the project ideas listed here are big enough to do as separate short-term sub-projects. Ideas for smaller features can be found in [our issue tracker](../issues).
 
 **Project status:**
-* **Active**: The project is being actively worked on by at least one person.
+* **Ongoing**: The project is being actively worked on by at least one person. Ongoing projects are marked with a :checkered_flag:.
 * **Open**: The project is accepting new proposals.
 * **Recurring**: An open-ended project that can be done multiple times. While many have undertaken and completed those projects in the past, those projects will continue accepting new idea proposals to continuously improve the core features/aspects of the system. Recurring projects are marked with `R` in the side bar.
 * **Archived**: The project is not accepting new proposals. This could be the case for project ideas formulated in the past and are no longer deemed necessary.
