@@ -1,6 +1,6 @@
 * **Priority**: Very High
 * **Knowledge required**: Front-end development/testing
-* **Status**: Open
+* **Status**: Ongoing
 
 Currently, TEAMMATES does not have a good way to disseminate information to users, such as announcements about new features, but more importantly, warnings about deprecated/removed features. The lack of such feature indicates lack of regard to users, and we do not want to be such a system.
 
