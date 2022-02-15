@@ -1,3 +1,7 @@
+## 2022
+
+* [Non-Registered Instructor Access](./Non-Registered-Instructor-Access)
+
 ## 2021
 
 * [Audit Logs for Instructors](./Audit-Logs-for-Instructors)

@@ -5,8 +5,6 @@
 1. [Performance Hero](./Performance-Hero) `VH` `R` :microscope:
 1. [Automation Hero](./Automation-Hero) `VH` :microscope: :checkered_flag:
 1. [Message of the Day](./Message-of-the-Day) `VH`
-
-1. [Non-Registered Instructor Access](./Non-Registered-Instructor-Access) `H` :checkered_flag:
 1. [Selective Deadline Extensions](./Selective-Deadline-Extensions) `H`
 1. [Testing Hero](./Testing-Hero) `H` `R`
 
