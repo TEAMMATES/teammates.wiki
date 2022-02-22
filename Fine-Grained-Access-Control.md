@@ -1,4 +1,4 @@
-* **Priority**: Medium
+* **Priority**: Low
 * **Knowledge required**: Full-stack development/testing, Security Policy
 * **Status**: Open
 
@@ -7,5 +7,3 @@ A prevailing security policy principle is the principle of least privilege. Cour
 Points to consider:
 * How features are currently utilised and accessed might require a rethinking of current permission sets
 * Data migration might be required for changes that are incompatible with current data schema
-
-An extension from https://github.com/TEAMMATES/teammates/issues/10915
