@@ -4,6 +4,7 @@
 1. [Accessibility Hero](./Accessibility-Hero) `VH` `R` :microscope:
 1. [Performance Hero](./Performance-Hero) `VH` `R` :microscope:
 1. [Automation Hero](./Automation-Hero) `VH` :microscope:
+1. [Authentication Plus](./Authentication-Plus) `VH` :microscope:
 1. [Message of the Day](./Message-of-the-Day) `VH` :checkered_flag:
 1. [Selective Deadline Extensions](./Selective-Deadline-Extensions) `H` :checkered_flag:
 1. [Testing Hero](./Testing-Hero) `H` `R`
