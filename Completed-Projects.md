@@ -1,6 +1,8 @@
 ## 2022
 
 * [Non-Registered Instructor Access](./Non-Registered-Instructor-Access)
+* [Message of the Day](./Message-of-the-Day)
+* [Selective Deadline Extension](./Selective-Deadline-Extension)
 
 ## 2021
 
