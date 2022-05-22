@@ -2,11 +2,11 @@
 
 **Project Ideas**
 1. [Google Cloud SQL Migration](./Google-Cloud-SQL-Migration) `VH` :microscope: :checkered_flag:
-1. [Accessibility Hero](./Accessibility-Hero) `VH` `R` :microscope:
-1. [Performance Hero](./Performance-Hero) `VH` `R` :microscope:
-1. [Automation Hero](./Automation-Hero) `VH` :microscope:
 1. [Authentication Plus](./Authentication-Plus) `VH` :microscope:
 1. [Account Request Form Upgrade](./Account-Request-Form-Upgrade) `VH`
+1. [Accessibility Hero](./Accessibility-Hero) `VH` `R` :microscope:
+1. [Automation Hero](./Automation-Hero) `VH` :microscope:
+1. [Performance Hero](./Performance-Hero) `H` `R` :microscope:
 1. [Testing Hero](./Testing-Hero) `H` `R`
 
 1. [LMS Integration](./LMS-Integration) `M` :microscope:
