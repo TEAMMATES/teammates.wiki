@@ -12,7 +12,7 @@
 1. [LMS Integration](./LMS-Integration) `M` :microscope:
 1. [Comments for Responses](./Comments-for-Responses) `M` `R`
 1. [Multiple Team Structures](./Multiple-Team-Structures) `M`
-1. [Per-Receiver Submission](./Per-Receiver-Submission) `M`
+1. [Per-Receiver Submission](./Per-Receiver-Submission) `M` :checkered_flag:
 1. [Questions Plus](./Questions-Plus) `M` `R`
 1. [Reports Plus](./Reports-Plus) `M` `R`
 1. [Rich-Text in Questions](./Rich-Text-in-Questions) `M`
