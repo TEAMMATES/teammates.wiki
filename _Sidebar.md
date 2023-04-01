@@ -8,6 +8,7 @@
 1. [Automation Hero](./Automation-Hero) `VH` :microscope:
 1. [Performance Hero](./Performance-Hero) `H` `R` :microscope:
 1. [Testing Hero](./Testing-Hero) `H` `R`
+1. [Usability Hero](./Usability-Hero) `H` `R`
 
 1. [LMS Integration](./LMS-Integration) `M` :microscope:
 1. [Comments for Responses](./Comments-for-Responses) `M` `R`
