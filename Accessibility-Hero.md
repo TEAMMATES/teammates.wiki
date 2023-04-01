@@ -1,6 +1,6 @@
 * **Priority**: Very High
 * **Knowledge required**: Front-end development, UI design, writing
-* **Status**: Open, Recurring
+* **Status**: Completed
 
 Improve accessibility of TEAMMATES.
 

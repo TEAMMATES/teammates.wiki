@@ -1,6 +1,6 @@
 * **Priority**: Very High
 * **Knowledge required**: Full-stack development/testing
-* **Status**: Ongoing
+* **Status**: Completed
 
 Currently, we only support Google social account as a form of identity provider. This precludes all users without Google account or users who are not willing to use their (likely personal) Google account from using the system.
 While keeping Google social account login as an option is a plus, our main identity provider should be a proper authentication solution, such as [Firebase authentication](https://firebase.google.com/docs/auth) or [AWS Cognito](https://aws.amazon.com/cognito) or even a home-made solution.
