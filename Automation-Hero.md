@@ -2,7 +2,7 @@
 * **Knowledge required**: DevOps, scripting
 * **Status**: Open
 
-Currently, we handle all lifecycle of issues and PRs manually. There is a limited automation via [`teammates-bot`](https://github.com/TEAMMATES/teammates-ops/tree/master/github-bot) which checks for PR title and description.
+Currently, we handle all lifecycle of issues and PRs manually. There is a limited automation which [checks for PR title and description](https://github.com/TEAMMATES/teammates/blob/master/.github/workflows/pr.yml) and another which [adds explanatory comment to good first issues](https://github.com/TEAMMATES/teammates/blob/master/.github/workflows/comment-goodfirstissue.yml).
 
 Due to the lack of automation, we encounter problems such as:
 * Issues that are open for 2+ years and no longer getting attention. Are they still relevant? Are the issues still existing in the current version of the system?
