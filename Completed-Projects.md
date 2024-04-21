@@ -1,6 +1,9 @@
 ## 2024
 
 * [Per-Receiver Submission](./Per-Receiver-Submission)
+* [Account Request Form Upgrade](./Account-Request-Form-Upgrade)
+* [Audit Logs for Instructors](./Audit-Logs-for-Instructors)
+* [Results View Tracking](./Results-View-Tracking)
 
 ## 2023
 

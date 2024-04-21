@@ -2,19 +2,16 @@
 
 **Project Ideas**
 1. [Google Cloud SQL Migration](./Google-Cloud-SQL-Migration) `VH` :microscope: :checkered_flag:
-1. [Account Request Form Upgrade](./Account-Request-Form-Upgrade) `VH` :checkered_flag:
 1. [Automation Hero](./Automation-Hero) `VH` :microscope:
 1. [Performance Hero](./Performance-Hero) `H` `R` :microscope:
 1. [Testing Hero](./Testing-Hero) `H` `R`
 1. [Usability Hero](./Usability-Hero) `H` `R`
-1. [Audit Logs for Instructors](./Audit-Logs-for-Instructors) `H` :checkered_flag:
 
 1. [LMS Integration](./LMS-Integration) `M` :microscope:
 1. [Comments for Responses](./Comments-for-Responses) `M` `R`
 1. [Multiple Course Structures](./Multiple-Course-Structures) `M` :checkered_flag:
 1. [Questions Plus](./Questions-Plus) `M` `R`
 1. [Reports Plus](./Reports-Plus) `M` `R`
-1. [Results View Tracking](./Results-View-Tracking) `M` :checkered_flag:
 1. [Rich-Text in Questions](./Rich-Text-in-Questions) `M`
 
 1. [Data Protection](./Data-Protection) `M` :microscope:

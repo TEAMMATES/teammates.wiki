@@ -1,6 +1,6 @@
 * **Priority**: Very High
 * **Knowledge required**: Full-stack development/testing
-* **Status**: Ongoing
+* **Status**: Completed
 
 Currently, we use Google form to collect requests for instructor account. While it is free and easy to set up, it comes with many obvious drawbacks:
 - Not professional ("easy way out").
