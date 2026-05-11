@@ -16,6 +16,7 @@
 
 1. [Data Protection](./Data-Protection) `M` :microscope:
 1. [Fine Grained Access Control](./Fine-Grained-Access-Control) `L`
+1. [Automated Vulnerability Assessment](./Automated-Vulnerability-Assessment) `VL` 🔬
 
 1. [Email Plus](./Email-Plus) `L` `R`
 
